@@ -4,9 +4,9 @@ import { useState } from 'react';
 import { usePathname } from 'next/navigation';
 
 const links = [
-  { href: '/#services', label: 'Услуги' },
+  { href: '/#services', label: 'Заказчикам' },
   { href: '/projects', label: 'Архитектура' },
-  { href: '/education', label: 'Для дизайнеров' },
+  { href: '/pro', label: 'Дизайнерам · PRO' },
   { href: '/#about', label: 'О проекте' },
 ];
 

@@ -7,18 +7,10 @@ import { educationProducts } from '@/lib/education';
 import FloatingCta from '@/components/FloatingCta';
 import './home.css';
 
-const chips = [
-  { label: 'Квартира', href: '/brief/apartment' },
-  { label: 'Дом', href: '/brief/house' },
-  { label: 'Интерьер', href: '/service/design' },
-  { label: 'AI-визуализация', href: '/service/visual' },
-  { label: 'Комплектация', href: '/service/equipment' },
-];
-
 const nav = [
-  { label: 'Услуги', href: '/#services' },
+  { label: 'Заказчикам', href: '/#services' },
   { label: 'Архитектура', href: '/projects' },
-  { label: 'Для дизайнеров', href: '/education' },
+  { label: 'Дизайнерам · PRO', href: '/pro', accent: true },
   { label: 'О проекте', href: '/#about' },
 ];
 
@@ -28,7 +20,6 @@ function Arrow() {
 
 export default function Home() {
   const [menu, setMenu] = useState(false);
-  const withImg = architectureProjects.filter((p) => p.exterior);
 
   return <div className="xPage"><main>
     <section className="xHero">
@@ -40,7 +31,7 @@ export default function Home() {
 
       <div className="xTop">
         <Link href="/" className="xBrand"><span className="xMark" aria-hidden="true"><i/><i/><i/><i/></span>re:project</Link>
-        <nav className="xNav">{nav.map((n) => <a key={n.href} href={n.href}>{n.label}</a>)}</nav>
+        <nav className="xNav">{nav.map((n) => <a key={n.href} href={n.href} className={n.accent ? 'xNavOn' : undefined}>{n.label}</a>)}</nav>
         <div className="xTopRight">
           <Link href="/account" className="xPill xPillLight">Личный кабинет</Link><Link href="/account" className="xCircle" aria-label="Личный кабинет"><Arrow/></Link>
           <button className="xBurger" onClick={() => setMenu(!menu)} aria-label="Меню" aria-expanded={menu}><i/><i/></button>
@@ -50,15 +41,22 @@ export default function Home() {
 
       <div className="xHeroBody">
         <h1>Проектирую дома<br/>и интерьеры, в которых<br/>хочется жить</h1>
-        <div className="xChips">{chips.map((c) => <Link key={c.label} href={c.href} className="xChip">{c.label}</Link>)}</div>
+        <p className="xHeroLead">Выберите, кто вы, – и сайт покажет то, что нужно именно вам.</p>
       </div>
 
-      <div className="xSlider">
-        <div className="xSliderBar"><span>01</span><i><b/></i><span>{String(withImg.length).padStart(2, '0')}</span></div>
-        <div className="xSlides">{withImg.map((p) => <Link key={p.id} href={`/projects/${p.id}`} className="xSlide">
-          <img src={p.exterior} alt={`${p.title} — экстерьер`} />
-          <div><strong>{p.title}</strong><small>{[p.floors, p.area].filter((v) => v && v !== '—').join(' · ') || 'Типовой проект'}</small></div>
-        </Link>)}</div>
+      <div className="xDoors">
+        <Link href="/#services" className="xDoor">
+          <div className="xDoorTop"><span>01 · ДЛЯ ЗАКАЗЧИКОВ</span><span className="xDoorTag">от 2 000 ₽</span></div>
+          <h2>Я строю дом или&nbsp;делаю ремонт</h2>
+          <p>Готовые проекты домов, дизайн интерьера, планировки, AI-визуализация, комплектация и надзор.</p>
+          <span className="xDoorGo">Подобрать услугу <span className="xCircle xCircleSm"><Arrow/></span></span>
+        </Link>
+        <Link href="/pro" className="xDoor xDoorLight">
+          <div className="xDoorTop"><span>02 · RE:PROJECT PRO</span><span className="xDoorTag">Новое</span></div>
+          <h2>Я дизайнер или&nbsp;архитектор</h2>
+          <p>Шаблоны техпроекта, рабочие системы, курсы и программа «Вход в профессию» – из реальной практики.</p>
+          <span className="xDoorGo">Перейти в PRO <span className="xCircle xCircleSm"><Arrow/></span></span>
+        </Link>
       </div>
     </section>
 
@@ -106,13 +104,13 @@ export default function Home() {
     </section>
 
     <section className="xSection xEdu">
-      <div className="xHead"><div><span className="xIdx">(05)</span><span className="xLabel">Для дизайнеров</span></div><div><h2 className="xBig">Инструменты, которые <b>работают в проекте</b></h2><p className="xSmall xLead">Готовые кейсы, чек-листы, шаблоны и рабочие системы – без уроков и домашних заданий. Купили, получили материалы, применили в своём проекте.</p></div></div>
+      <div className="xHead"><div><span className="xIdx">(05)</span><span className="xLabel">re:project PRO</span></div><div><h2 className="xBig">Инструменты, которые <b>работают в проекте</b></h2><p className="xSmall xLead">Готовые кейсы, чек-листы, шаблоны и рабочие системы – без уроков и домашних заданий. Купили, получили материалы, применили в своём проекте.</p></div></div>
       <div className="xEduGrid">{educationProducts.map((e) => <Link key={e.slug} href={`/education/${e.slug}`} className="xEduCard">
         <div className="xServiceTop"><small>{e.num} · {e.category}</small><span className="xPrice">{e.price}</span></div>
         <h3>{e.title}</h3>
         <span className="xMore">Открыть <Arrow/></span>
       </Link>)}</div>
-      <div className="xBtnRow"><Link href="/education" className="xPill xPillLight">Все материалы</Link><Link href="/education" className="xCircle" aria-label="Все материалы"><Arrow/></Link></div>
+      <div className="xBtnRow"><Link href="/pro" className="xPill xPillLight">Перейти в PRO</Link><Link href="/pro" className="xCircle" aria-label="Перейти в PRO"><Arrow/></Link></div>
     </section>
 
     <section className="xCta">
@@ -123,6 +121,7 @@ export default function Home() {
 
   <footer className="xFooter">
     <div><b>re:project</b><p>architecture · interior · technology</p></div>
+    <div><small>Направления</small><a href="/#services">Для заказчиков</a><a href="/pro">re:project PRO</a></div>
     <div><small>Контакты</small><a href="mailto:hello@reproject.ru">hello@reproject.ru</a><a href="https://t.me/reprojectarh" target="_blank" rel="noreferrer">Telegram-канал</a></div>
     <div><small>Юридическое</small><a href="/legal/contract">Договор оказания услуг</a><a href="/legal">Политика обработки данных</a></div>
     <p className="xCopy">© 2026 re:project</p>
