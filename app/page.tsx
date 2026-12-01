@@ -24,6 +24,7 @@ export default function Home() {
   return <div className="xPage"><main>
     <section className="xHero">
       <picture>
+        <source media="(max-width: 860px)" srcSet="/home/hero-tall.jpg" />
         <img className="xHeroImg" src="/home/hero-wide.jpg" alt="Одноэтажный дом re:project в тёмной обшивке среди сосен" />
       </picture>
       <div className="xHeroShade" />

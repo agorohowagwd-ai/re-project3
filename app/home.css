@@ -161,3 +161,11 @@
 .xPage .xDoorLight .xCircle{background:#111;color:#fff!important}
 .xPage .xDoor:hover .xCircle{transform:rotate(45deg)}
 @media (max-width:860px){.xPage .xDoors{grid-template-columns:minmax(0,1fr)}}
+
+/* Мобильная версия: вертикальная визуализация сверху, карточки «дверей» под домом */
+@media (max-width:860px){
+  .xPage .xHero{background:#1c1b20}
+  .xPage .xHeroImg{bottom:auto;height:auto;aspect-ratio:941/1672;-webkit-mask-image:linear-gradient(180deg,#000 82%,transparent 100%);mask-image:linear-gradient(180deg,#000 82%,transparent 100%)}
+  .xPage .xHeroShade{background:linear-gradient(180deg,rgba(20,20,24,.55) 0%,rgba(20,20,24,.15) 30%,rgba(20,20,24,0) 55%)}
+  .xPage .xDoors{padding-top:max(56px,calc(138vw - 300px))}
+}
