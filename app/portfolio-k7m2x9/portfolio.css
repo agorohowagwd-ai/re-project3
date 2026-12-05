@@ -1,0 +1,53 @@
+/* Портфолио для работодателей. Поверх home.css, шрифт не меньше 15px */
+.fPage .fTop{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;padding:6px clamp(4px,1vw,12px) 18px}
+.fPage .fName{font-size:17px;font-weight:600}
+.fPage .fNav{display:flex;gap:4px;background:var(--xCard);border:1px solid rgba(255,255,255,.12);border-radius:999px;padding:4px}
+.fPage .fNav a{font-size:15px;padding:9px 16px;border-radius:999px}
+.fPage .fNav a:hover{background:rgba(255,255,255,.1)}
+
+.fPage .fHero{display:flex;flex-wrap:wrap;gap:12px}
+.fPage .fHeroMain{flex:999 1 560px;min-width:0;background:var(--xCard);border-radius:var(--xR);padding:clamp(28px,4vw,56px);display:flex;flex-direction:column;gap:24px}
+.fPage .fEyebrow{font-size:15px;letter-spacing:.12em;color:var(--xMuted)}
+.fPage .fHero h1{margin:0;font-size:clamp(40px,5.4vw,80px);font-weight:400;line-height:1;letter-spacing:-.04em}
+.fPage .fLead{margin:0;font-size:17px;line-height:1.7;color:#c9c8cc;max-width:640px}
+.fPage .fFacts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:auto;padding-top:16px}
+.fPage .fFacts div{border-top:1px solid var(--xLine);padding-top:14px}
+.fPage .fFacts b{display:block;font-size:28px;font-weight:500;letter-spacing:-.02em}
+.fPage .fFacts span{font-size:15px;color:var(--xMuted)}
+.fPage .fSkills{flex:1 1 340px;background:var(--xCard);border-radius:var(--xR);padding:32px 28px}
+.fPage .fSkills small{display:block;font-size:15px;letter-spacing:.1em;color:var(--xMuted);margin-bottom:14px}
+.fPage .fSkills ul{list-style:none;margin:0;padding:0}
+.fPage .fSkills li{font-size:16px;line-height:1.45;padding:11px 0;border-top:1px solid var(--xLine)}
+
+.fPage .fCases{padding:80px clamp(8px,2.6vw,34px)}
+.fPage .fHead{display:flex;flex-wrap:wrap;align-items:end;gap:24px;margin-bottom:32px}
+.fPage .fHead h2{margin:0;font-size:clamp(32px,4vw,58px);font-weight:300;line-height:1.05;letter-spacing:-.035em;color:#c9c8cc}
+.fPage .fHead h2 b{color:#fff;font-weight:600}
+.fPage .fIndex{list-style:none;margin:0 0 56px;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:32px}
+.fPage .fIndex a{display:flex;align-items:baseline;gap:14px;padding:13px 0;border-top:1px solid var(--xLine);font-size:16px}
+.fPage .fIndex a:hover{color:#fff}
+.fPage .fIndex span{color:var(--xMuted);width:28px;flex:none;font-size:15px}
+.fPage .fIndex em{margin-left:auto;font-style:normal;font-size:15px;color:var(--xMuted);white-space:nowrap}
+
+.fPage .fCase{display:flex;flex-wrap:wrap;gap:24px;padding:40px 0;border-top:1px solid var(--xLine);scroll-margin-top:20px}
+.fPage .fCaseInfo{flex:1 1 320px;max-width:420px;display:flex;flex-direction:column;gap:14px}
+.fPage .fNum{font-size:15px;color:var(--xMuted);letter-spacing:.04em}
+.fPage .fCase h3{margin:0;font-size:26px;font-weight:500;line-height:1.2;letter-spacing:-.02em}
+.fPage .fCase dl{margin:0;display:flex;flex-direction:column;gap:6px}
+.fPage .fCase dl div{display:flex;gap:10px;font-size:15px}
+.fPage .fCase dt{color:var(--xMuted);width:70px;flex:none}
+.fPage .fCase dd{margin:0}
+.fPage .fScope{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px}
+.fPage .fScope li{font-size:15px;padding:6px 12px;border-radius:999px;border:1px solid var(--xLine)}
+.fPage .fNote{margin:0;font-size:15px;line-height:1.6;color:var(--xMuted)}
+.fPage .fSheets{flex:999 1 520px;min-width:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px;align-content:start}
+.fPage .fSheet{display:flex;flex-direction:column;gap:8px;background:var(--xCard);border-radius:16px;padding:10px;transition:transform .3s cubic-bezier(.22,1,.36,1)}
+.fPage .fSheet:hover{transform:translateY(-3px)}
+.fPage .fSheet img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:10px;background:#fff}
+.fPage .fSheet span{font-size:15px;color:#c9c8cc;padding:0 4px 4px}
+.fPage .fEmpty{flex:999 1 520px;min-height:180px;border:1px dashed rgba(255,255,255,.2);border-radius:16px;display:flex;align-items:center;justify-content:center;font-size:15px;color:var(--xMuted);text-align:center;padding:20px}
+
+.fPage .fFoot{padding:40px clamp(8px,2.6vw,34px) 30px;border-top:1px solid var(--xLine)}
+.fPage .fFoot p{margin:0 0 8px;font-size:15px;color:var(--xMuted);max-width:720px;line-height:1.6}
+
+@media (max-width:760px){.fPage .fIndex{grid-template-columns:minmax(0,1fr)}.fPage .fFacts{grid-template-columns:minmax(0,1fr)}.fPage .fCaseInfo{max-width:none}}
