@@ -10,8 +10,9 @@
 .fPage .fEyebrow{font-size:15px;letter-spacing:.12em;color:var(--xMuted)}
 .fPage .fHero h1{margin:0;font-size:clamp(40px,5.4vw,80px);font-weight:400;line-height:1;letter-spacing:-.04em}
 .fPage .fLead{margin:0;font-size:17px;line-height:1.7;color:#c9c8cc;max-width:640px}
-.fPage .fFacts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:auto;padding-top:16px}
-.fPage .fFacts div{border-top:1px solid var(--xLine);padding-top:14px}
+.fPage .fFacts{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;margin-top:auto;padding-top:24px}
+.fPage .fFacts .fFact{display:flex;flex-direction:column;gap:4px}
+.fPage .fFacts img{width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:14px;margin-bottom:12px;background:#fff}
 .fPage .fFacts b{display:block;font-size:28px;font-weight:500;letter-spacing:-.02em}
 .fPage .fFacts span{font-size:15px;color:var(--xMuted)}
 .fPage .fSkills{flex:1 1 340px;background:var(--xCard);border-radius:var(--xR);padding:32px 28px}
@@ -58,3 +59,4 @@
 .fPage .fHeroText{flex:1 1 520px;min-width:0;display:flex;flex-direction:column;gap:24px}
 .fPage .fAvatar{width:clamp(180px,18vw,280px);height:clamp(180px,18vw,280px);border-radius:50%;object-fit:cover;object-position:center top;border:1px solid rgba(255,255,255,.2);flex:none;margin-right:clamp(0px,4vw,80px)}
 @media (max-width:760px){.fPage .fAvatar{order:-1;margin:0}}
+@media (max-width:1100px) and (min-width:761px){.fPage .fFacts{grid-template-columns:repeat(3,minmax(0,1fr))}}
