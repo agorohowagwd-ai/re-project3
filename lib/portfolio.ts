@@ -13,6 +13,7 @@ export type PortfolioCase = {
   role: string;
   scope: string[];
   note?: string;
+  photos?: boolean;
   sheets: PortfolioSheet[];
 };
 
@@ -56,8 +57,20 @@ export const portfolioCases: PortfolioCase[] = [
     sheets: [{"src": "/projects/re-project-1/exterior.png", "caption": "Дом 1 – визуализация"}, {"src": "/projects/re-project-1/plan.jpg", "caption": "Дом 1 – план"}, {"src": "/projects/re-project-2/exterior.png", "caption": "Дом 2 – визуализация"}, {"src": "/projects/re-project-2/plan.jpg", "caption": "Дом 2 – план с зонированием"}, {"src": "/projects/re-project-3/exterior.png", "caption": "Дом 3 – визуализация"}],
   },
   {
-    id: "house-2fl",
+    id: "built",
     num: "02",
+    section: "Реализация",
+    title: "Реализованные каркасные дома",
+    object: "Частные каркасные дома на свайном фундаменте",
+    role: "Автор проекта",
+    scope: ["архитектура и планировки", "рабочая документация", "авторский надзор", "стройка по этапам: фундамент, каркас, кровля"],
+    note: "Визуализация проекта и фото с объекта на разных этапах строительства.",
+    photos: true,
+    sheets: [{"src": "/portfolio/built/01.jpg", "caption": "Дом 1 – визуализация"}, {"src": "/portfolio/built/02.jpg", "caption": "Дом 1 – обвязка на свайном фундаменте"}, {"src": "/portfolio/built/03.jpg", "caption": "Дом 1 – каркас стен"}, {"src": "/portfolio/built/04.jpg", "caption": "Дом 1 – каркас, перекрытия и ветрозащита"}, {"src": "/portfolio/built/05.jpg", "caption": "Дом 2 – визуализация"}, {"src": "/portfolio/built/06.jpg", "caption": "Дом 2 – терраса, визуализация"}, {"src": "/portfolio/built/07.jpg", "caption": "Дом 2 – обвязка на сваях"}, {"src": "/portfolio/built/08.jpg", "caption": "Дом 2 – каркас стен"}, {"src": "/portfolio/built/09.jpg", "caption": "Дом 3 – визуализация"}, {"src": "/portfolio/built/10.jpg", "caption": "Дом 3 – каркас стен"}, {"src": "/portfolio/built/11.jpg", "caption": "Дом 3 – стропильная система"}, {"src": "/portfolio/built/12.jpg", "caption": "Дом 3 – построенный дом"}, {"src": "/portfolio/built/13.jpg", "caption": "Дом 4 – визуализация"}],
+  },
+  {
+    id: "house-2fl",
+    num: "03",
     section: "Рабочая документация",
     title: "Технический проект двухэтажного дома из бруса",
     object: "Частный дом из бруса, 1 этаж + мансарда",
@@ -68,7 +81,7 @@ export const portfolioCases: PortfolioCase[] = [
   },
   {
     id: "house-1fl",
-    num: "03",
+    num: "04",
     section: "Рабочая документация",
     title: "Технический проект одноэтажного дома из бруса",
     object: "Частный дом из бруса, 1 этаж",
@@ -79,7 +92,7 @@ export const portfolioCases: PortfolioCase[] = [
   },
   {
     id: "lobby",
-    num: "04",
+    num: "05",
     section: "Интерьер",
     title: "Интерьер общественных зон жилого комплекса",
     object: "Вестибюль, тамбур и лифтовой холл 1 этажа",
@@ -90,7 +103,7 @@ export const portfolioCases: PortfolioCase[] = [
   },
   {
     id: "finish-demo",
-    num: "05",
+    num: "06",
     section: "Отделка",
     title: "Проект отделки дома для выставочного посёлка",
     object: "Одноэтажный частный дом",
@@ -100,7 +113,7 @@ export const portfolioCases: PortfolioCase[] = [
   },
   {
     id: "finish-ceramic",
-    num: "06",
+    num: "07",
     section: "Отделка",
     title: "Проект отделки дома из керамических блоков",
     object: "Двухэтажный дом из крупноформатных керамических блоков",
@@ -110,7 +123,7 @@ export const portfolioCases: PortfolioCase[] = [
   },
   {
     id: "electrical",
-    num: "07",
+    num: "08",
     section: "Электрика",
     title: "Проект ЭОМ одноэтажного дома",
     object: "Частный дом, 1 этаж",
@@ -120,7 +133,7 @@ export const portfolioCases: PortfolioCase[] = [
   },
   {
     id: "electrical-2fl",
-    num: "08",
+    num: "09",
     section: "Электрика",
     title: "Проект ЭОМ двухэтажного дома",
     object: "Частный дом, 2 этажа",
@@ -130,7 +143,7 @@ export const portfolioCases: PortfolioCase[] = [
   },
   {
     id: "nodes",
-    num: "09",
+    num: "10",
     section: "Узлы",
     title: "Альбом конструктивных узлов",
     object: "Деревянные дома: брус и каркас",
@@ -140,7 +153,7 @@ export const portfolioCases: PortfolioCase[] = [
   },
   {
     id: "layouts-brus",
-    num: "10",
+    num: "11",
     section: "Планировочные решения",
     title: "Планировка дома из клеёного бруса",
     object: "Одноэтажный дом, клеёный брус",
@@ -150,7 +163,7 @@ export const portfolioCases: PortfolioCase[] = [
   },
   {
     id: "layouts-variants",
-    num: "11",
+    num: "12",
     section: "Планировочные решения",
     title: "Два варианта планировки по анкете заказчика",
     object: "Одноэтажный дом",
@@ -160,7 +173,7 @@ export const portfolioCases: PortfolioCase[] = [
   },
   {
     id: "layouts-mansard",
-    num: "12",
+    num: "13",
     section: "Планировочные решения",
     title: "Планировки дома с мансардой",
     object: "Дом, 1 этаж + мансарда",
@@ -170,7 +183,7 @@ export const portfolioCases: PortfolioCase[] = [
   },
   {
     id: "concepts",
-    num: "13",
+    num: "14",
     section: "Архитектура",
     title: "Архитектурные концепции",
     object: "Общественные и жилые здания",
