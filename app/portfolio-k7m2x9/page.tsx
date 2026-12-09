@@ -31,7 +31,7 @@ export default function PortfolioPage() {
             </div>
             <img className="fAvatar" src="/author.jpg" alt={o.name} />
           </div>
-          <div className="fFacts">{o.facts.map((f) => <div key={f.label}><b>{f.value}</b><span>{f.label}</span></div>)}</div>
+          <div className="fFacts">{o.facts.map((f) => <div key={f.label} className="fFact"><img src={f.img} alt="" loading="lazy" /><b>{f.value}</b><span>{f.label}</span></div>)}</div>
         </div>
         <div className="fSkills">
           <small>ЧТО ДЕЛАЮ</small>
