@@ -57,7 +57,7 @@ export default function PortfolioPage() {
             {c.note && <p className="fNote">{c.note}</p>}
           </div>
           {c.sheets.length > 0
-            ? <div className="fSheets">{c.sheets.map((s) => <a key={s.src} href={s.src} target="_blank" rel="noreferrer" className="fSheet">
+            ? <div className={c.photos ? "fSheets fPhotos" : "fSheets"}>{c.sheets.map((s) => <a key={s.src} href={s.src} target="_blank" rel="noreferrer" className="fSheet">
                 <img src={s.src} alt={s.caption} loading="lazy" />
                 <span>{s.caption}</span>
               </a>)}</div>
