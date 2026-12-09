@@ -118,8 +118,18 @@ export const portfolioCases: PortfolioCase[] = [
     sheets: [{"src": "/portfolio/eom/01.jpg", "caption": "Силовая и розеточная сеть"}, {"src": "/portfolio/eom/02.jpg", "caption": "Сеть освещения"}, {"src": "/portfolio/eom/03.jpg", "caption": "Дополнительная система уравнивания потенциалов"}],
   },
   {
-    id: "nodes",
+    id: "electrical-2fl",
     num: "08",
+    section: "Электрика",
+    title: "Проект ЭОМ двухэтажного дома",
+    object: "Частный дом, 2 этажа",
+    role: "Автор раздела ЭП",
+    scope: ["силовая и розеточная сеть по этажам", "сеть освещения по этажам"],
+    sheets: [{"src": "/portfolio/eom-2fl/01.jpg", "caption": "Силовая и розеточная сеть, 1 этаж"}, {"src": "/portfolio/eom-2fl/02.jpg", "caption": "Силовая и розеточная сеть, 2 этаж"}, {"src": "/portfolio/eom-2fl/03.jpg", "caption": "Сеть освещения, 1 этаж"}, {"src": "/portfolio/eom-2fl/04.jpg", "caption": "Сеть освещения, 2 этаж"}],
+  },
+  {
+    id: "nodes",
+    num: "09",
     section: "Узлы",
     title: "Альбом конструктивных узлов",
     object: "Деревянные дома: брус и каркас",
@@ -129,7 +139,7 @@ export const portfolioCases: PortfolioCase[] = [
   },
   {
     id: "layouts-brus",
-    num: "09",
+    num: "10",
     section: "Планировочные решения",
     title: "Планировка дома из клеёного бруса",
     object: "Одноэтажный дом, клеёный брус",
@@ -139,7 +149,7 @@ export const portfolioCases: PortfolioCase[] = [
   },
   {
     id: "layouts-variants",
-    num: "10",
+    num: "11",
     section: "Планировочные решения",
     title: "Два варианта планировки по анкете заказчика",
     object: "Одноэтажный дом",
@@ -149,7 +159,7 @@ export const portfolioCases: PortfolioCase[] = [
   },
   {
     id: "layouts-mansard",
-    num: "11",
+    num: "12",
     section: "Планировочные решения",
     title: "Планировки дома с мансардой",
     object: "Дом, 1 этаж + мансарда",
@@ -159,7 +169,7 @@ export const portfolioCases: PortfolioCase[] = [
   },
   {
     id: "concepts",
-    num: "12",
+    num: "13",
     section: "Архитектура",
     title: "Архитектурные концепции",
     object: "Общественные и жилые здания",

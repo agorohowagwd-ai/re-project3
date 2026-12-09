@@ -54,3 +54,7 @@
 .fPage .fProgTitle{margin-top:24px}
 .fPage .fProgs{display:flex;flex-wrap:wrap;gap:6px}
 .fPage .fProgs span{font-size:15px;padding:6px 12px;border-radius:999px;border:1px solid var(--xLine)}
+.fPage .fHeroTop{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:32px}
+.fPage .fHeroText{flex:1 1 520px;min-width:0;display:flex;flex-direction:column;gap:24px}
+.fPage .fAvatar{width:clamp(180px,18vw,280px);height:clamp(180px,18vw,280px);border-radius:50%;object-fit:cover;object-position:center top;border:1px solid rgba(255,255,255,.2);flex:none;margin-right:clamp(0px,4vw,80px)}
+@media (max-width:760px){.fPage .fAvatar{order:-1;margin:0}}

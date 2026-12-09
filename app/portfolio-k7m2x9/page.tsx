@@ -23,9 +23,14 @@ export default function PortfolioPage() {
     <main>
       <section id="about" className="fHero">
         <div className="fHeroMain">
-          <span className="fEyebrow">ПОРТФОЛИО · {o.role.toUpperCase()}</span>
-          <h1>{o.name}</h1>
-          <p className="fLead">{o.summary}</p>
+          <div className="fHeroTop">
+            <div className="fHeroText">
+              <span className="fEyebrow">ПОРТФОЛИО · {o.role.toUpperCase()}</span>
+              <h1>{o.name}</h1>
+              <p className="fLead">{o.summary}</p>
+            </div>
+            <img className="fAvatar" src="/author.jpg" alt={o.name} />
+          </div>
           <div className="fFacts">{o.facts.map((f) => <div key={f.label}><b>{f.value}</b><span>{f.label}</span></div>)}</div>
         </div>
         <div className="fSkills">
