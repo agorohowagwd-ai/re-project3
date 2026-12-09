@@ -31,6 +31,8 @@ export default function PortfolioPage() {
         <div className="fSkills">
           <small>ЧТО ДЕЛАЮ</small>
           <ul>{o.skills.map((s) => <li key={s}>{s}</li>)}</ul>
+          <small className="fProgTitle">ПРОГРАММЫ</small>
+          <div className="fProgs">{o.programs.map((p) => <span key={p}>{p}</span>)}</div>
         </div>
       </section>
 
