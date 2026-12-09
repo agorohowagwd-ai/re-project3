@@ -51,3 +51,6 @@
 .fPage .fFoot p{margin:0 0 8px;font-size:15px;color:var(--xMuted);max-width:720px;line-height:1.6}
 
 @media (max-width:760px){.fPage .fIndex{grid-template-columns:minmax(0,1fr)}.fPage .fFacts{grid-template-columns:minmax(0,1fr)}.fPage .fCaseInfo{max-width:none}}
+.fPage .fProgTitle{margin-top:24px}
+.fPage .fProgs{display:flex;flex-wrap:wrap;gap:6px}
+.fPage .fProgs span{font-size:15px;padding:6px 12px;border-radius:999px;border:1px solid var(--xLine)}
