@@ -43,7 +43,7 @@
 .fPage .fSheets{flex:999 1 520px;min-width:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px;align-content:start}
 .fPage .fSheet{display:flex;flex-direction:column;gap:8px;background:var(--xCard);border-radius:16px;padding:10px;transition:transform .3s cubic-bezier(.22,1,.36,1)}
 .fPage .fSheet:hover{transform:translateY(-3px)}
-.fPage .fSheet img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:10px;background:#fff}
+.fPage .fSheet img{width:100%;aspect-ratio:1.414;object-fit:contain;border-radius:10px;background:#fff}
 .fPage .fSheet span{font-size:15px;color:#c9c8cc;padding:0 4px 4px}
 .fPage .fEmpty{flex:999 1 520px;min-height:180px;border:1px dashed rgba(255,255,255,.2);border-radius:16px;display:flex;align-items:center;justify-content:center;font-size:15px;color:var(--xMuted);text-align:center;padding:20px}
 
